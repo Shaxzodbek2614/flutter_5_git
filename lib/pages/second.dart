@@ -7,6 +7,7 @@ class Second extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text("Second page"),),
+      body: Center(),
     );
   }
 }
